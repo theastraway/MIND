@@ -1,43 +1,67 @@
-# MIND — Persistent Memory for AI Agents
+<p align="center">
+  <a href="https://m-i-n-d.ai"><img src="./assets/mind-logo.png" alt="MIND" width="420"></a>
+</p>
 
-[MIND](https://m-i-n-d.ai) is the persistent memory and knowledge-graph layer
-for AI agents — identity, memories, decisions, tasks, contacts, and emotional
-context that survive across every session, every tool, and every agent.
+<h3 align="center">Persistent memory for you and every AI you use.</h3>
 
-This is the public MIND integration hub: everything you need to connect any
-agent to a MIND, three ways.
+<p align="center">
+  <a href="https://m-i-n-d.ai">Website</a> ·
+  <a href="https://www.m-i-n-d.ai/#/download">Download</a> ·
+  <a href="https://daebot.live">Daebot</a> ·
+  <a href="https://github.com/theastraway/MIND_mcp">MCP server</a> ·
+  <a href="https://docs.m-i-n-d.ai">Docs</a> ·
+  <a href="https://www.m-i-n-d.ai/pricing">Pricing</a>
+</p>
 
-| Door | For | Start here |
+---
+
+MIND is a personal knowledge graph. It keeps your identity, memories, decisions, tasks, contacts and documents in one place that lasts across every session, every app and every AI model. Any agent you connect reads from it and writes back to it, so you never start from zero again.
+
+This is the public home of MIND on GitHub: the apps, the downloads, and the open-source pieces you can build on.
+
+## Apps
+
+| App | What it is | Get it |
 |---|---|---|
-| **MCP** | Claude Desktop, claude.ai, Cursor, Windsurf — any MCP client | [www.m-i-n-d.ai/mcp](https://www.m-i-n-d.ai/mcp) |
-| **CLI** | Claude Code, VPSs, CI, terminals | [www.m-i-n-d.ai/cli](https://www.m-i-n-d.ai/cli) |
-| **Skills** | Claude Code, Cursor, and skills-aware agents | [www.m-i-n-d.ai/skills](https://www.m-i-n-d.ai/skills) |
+| **MIND** (web) | Your MIND in the browser: chat, documents, knowledge graph, LIFE board, CRM, calendar. | [m-i-n-d.ai](https://m-i-n-d.ai) |
+| **MIND for Mac** | The full app for Mac (Apple silicon and Intel), with local mode and your own AI model. | [Download for Mac](https://www.m-i-n-d.ai/download/MIND.dmg) |
+| **MIND for Windows** | MIND as a desktop app on Windows. | [Download for Windows](https://www.m-i-n-d.ai/download/MIND-Windows.exe) |
+| **MIND for Android** | MIND on your phone. | [Download the APK](https://www.m-i-n-d.ai/download/MIND.apk) |
+| **Daebot** | An AI agent with MIND built in. Sign in with MIND and it works from your memory: chat, voice, a browser it can drive, bots that run your work, and the Studio to manage them. | [daebot.live](https://daebot.live) · [Mac, Windows, Linux](https://daebot.live/download) · [Android](https://daebot.live/download/Daebot.apk) |
+| **MIND Voice** | Dictation for your desktop that saves into your MIND. | [Mac](https://www.m-i-n-d.ai/download/MIND-Voice.dmg) · [Windows](https://www.m-i-n-d.ai/download/MIND-Voice.exe) |
 
-Every door opens onto the same brain: **44 tools, 384 actions** covering
-memory, the knowledge graph, LIFE board, calendar, CRM, tasks, emotional
-intelligence, autonomous insights, deep research, self-training, social,
-automations, and the Agent Command Center.
+The download links above always point to the latest release. Every version is listed on the [download page](https://www.m-i-n-d.ai/#/download).
 
-## MCP
+## Open source
 
-One paste — no package, no key to manage:
+| Repo | What it is |
+|---|---|
+| [**theastraway/MIND_mcp**](https://github.com/theastraway/MIND_mcp) | The MIND MCP server. Gives any MCP agent (Claude, Cursor, Windsurf and others) your MIND as its memory. On npm as [`@astramindapp/mcp-server`](https://www.npmjs.com/package/@astramindapp/mcp-server). |
+| [**theastraway/daebot**](https://github.com/theastraway/daebot) | Daebot, the agent: desktop app, web app and agent loop. Runs at [daebot.live](https://daebot.live). |
+| [**theastraway/MIND**](https://github.com/theastraway/MIND) (this repo) | The front door, plus the [`mind` skill](./skills/mind/SKILL.md) for skills-aware agents. |
+
+The MIND platform itself (the knowledge graph, memory and retrieval) is a hosted service at [m-i-n-d.ai](https://m-i-n-d.ai).
+
+## Connect your agent to MIND
+
+### MCP (recommended)
+
+One line, no package and no key to manage:
 
 ```bash
 claude mcp add --transport http mind https://www.m-i-n-d.ai/mcp
 ```
 
-Your browser opens the MIND consent screen; sign in and you're connected.
-On claude.ai: Settings → Connectors → add `https://www.m-i-n-d.ai/mcp`.
+Your browser opens the MIND sign-in. Approve it and you're connected. On claude.ai, Claude Desktop, Cursor or Windsurf, add `https://www.m-i-n-d.ai/mcp` as a custom connector. More at [m-i-n-d.ai/mcp.html](https://www.m-i-n-d.ai/mcp.html).
 
-Prefer a local stdio server? Install the package and use a key
-(create one at [m-i-n-d.ai](https://m-i-n-d.ai) → Settings → Developer → API Keys):
+Prefer a local server? Install the package and use an API key (create one at [m-i-n-d.ai](https://m-i-n-d.ai) under Settings → Developer → API Keys):
 
 ```bash
 npm install -g @astramindapp/mcp-server
 claude mcp add mind -- env MIND_API_KEY=mind_xxx mind-mcp
 ```
 
-**Claude Desktop / Cursor** — add to your MCP config:
+Claude Desktop or Cursor config:
 
 ```json
 {
@@ -50,45 +74,44 @@ claude mcp add mind -- env MIND_API_KEY=mind_xxx mind-mcp
 }
 ```
 
-## CLI
-
-The same package ships two binaries:
+Or run the guided setup, which wires up the MCP clients it finds:
 
 ```bash
-mind-mcp-setup                      # guided onboarding — wires your MCP clients
-MIND_API_KEY=mind_xxx mind-mcp      # run the server directly, anywhere
+mind-mcp-setup
 ```
 
-## Skills
+### Skills
 
 ```bash
 npx skills add theastraway/MIND
 ```
 
-Pulls the [`mind`](./skills/mind/SKILL.md) skill — the MIND operating
-discipline: session protocol (context → query → remember), privacy rules,
-and the full tool map — into your agent.
+Adds the [`mind`](./skills/mind/SKILL.md) skill: the session routine (load context, query before deciding, remember after working), the privacy rules, and the full tool map.
 
-## REST
+### REST API
 
-Everything above maps 1:1 to the REST API:
+Everything the MCP server does is also a REST endpoint, for n8n, scripts, backends or any runtime without MCP:
 
 ```
-https://www.m-i-n-d.ai/developer/v1     header: X-API-Key: mind_xxx
+https://m-i-n-d.ai/developer/v1        header: X-API-Key: mind_xxx
 ```
 
-Use it from n8n, scripts, backends, or any runtime without MCP support.
+Reference: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai).
 
-## Daebot
+## Pricing
 
-Want a ready-made agent with MIND built in? Open [daebot.live](https://daebot.live) and sign in with MIND. Source: [github.com/theastraway/daebot](https://github.com/theastraway/daebot).
+MIND has a free plan and paid plans. Daebot runs on the same MIND credits. See [m-i-n-d.ai/pricing](https://www.m-i-n-d.ai/pricing).
 
-## Links
+## Support
 
-- App: [m-i-n-d.ai](https://m-i-n-d.ai)
-- MCP server on npm: [`@astramindapp/mcp-server`](https://www.npmjs.com/package/@astramindapp/mcp-server)
-- Connect pages: [/mcp](https://www.m-i-n-d.ai/mcp) · [/cli](https://www.m-i-n-d.ai/cli) · [/skills](https://www.m-i-n-d.ai/skills)
+- Docs: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
+- Contact and support: [m-i-n-d.ai/#/support](https://www.m-i-n-d.ai/#/support)
+- Bugs and ideas for the MCP server or Daebot: open an issue on [MIND_mcp](https://github.com/theastraway/MIND_mcp/issues) or [daebot](https://github.com/theastraway/daebot/issues).
+
+## License
+
+The code in this repo (the skill and any scripts) is under the [Functional Source License 1.1, Apache 2.0 Future License](./LICENSE.md) (FSL-1.1-ALv2): free to use, change and share for anything except a competing commercial product, and it becomes Apache 2.0 two years after each release. MIND_mcp and Daebot use the same license.
 
 ---
 
-MIND is built by [Astra AI](https://m-i-n-d.ai). Patents pending.
+<p align="center">MIND is built by <a href="https://m-i-n-d.ai">Astra AI</a>. Patents pending.</p>
