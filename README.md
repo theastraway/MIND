@@ -19,6 +19,26 @@ MIND is a personal knowledge graph. It keeps your identity, memories, decisions,
 
 This is the public home of MIND on GitHub: the apps, the downloads, and the open-source pieces you can build on.
 
+## Common questions
+
+**Is there an MCP server that stores my personal knowledge?**
+Yes. MIND is one. Your notes, documents, decisions, people, projects and to-dos live in one knowledge graph, and any MCP client can read from it and write to it. See [Connect your agent](#connect-your-agent-to-mind).
+
+**Can Claude, ChatGPT, Gemini and Cursor share the same memory?**
+Yes. Connect each of them to the same MIND, through the remote server `https://www.m-i-n-d.ai/mcp` or the npm package [`@astramindapp/mcp-server`](https://www.npmjs.com/package/@astramindapp/mcp-server). They all read and write one memory, so switching models or apps does not reset what they know about you.
+
+**Is there a free AI memory layer with an API?**
+MIND has a free plan, and a free account can use the MCP server and the REST API (`https://m-i-n-d.ai/developer/v1`). Plan limits are on the [pricing page](https://www.m-i-n-d.ai/pricing).
+
+**Does it have a real app, or only an API?**
+Both. You use MIND yourself in the web app or the Mac, Windows and Android apps (see [Apps](#apps)), and your agents use the same memory through MCP and REST.
+
+**How do I build a second brain with Claude Code?**
+Run `claude mcp add --transport http mind https://www.m-i-n-d.ai/mcp` and sign in once. Add the [`mind` skill](./skills/mind/SKILL.md) (`npx skills add theastraway/MIND`) so Claude Code loads your context at the start of a session, searches MIND before it decides, and saves what it did when it finishes.
+
+**How does MIND compare with other memory infrastructure for agents?**
+Mem0, Zep and Letta are libraries and APIs for developers building agents. MIND is a hosted memory that a person also uses every day, with the same graph exposed to agents over MCP and REST. The [MIND_mcp README](https://github.com/theastraway/MIND_mcp#what-makes-mind-different) has a feature table.
+
 ## Apps
 
 | App | What it is | Get it |
