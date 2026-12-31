@@ -1,0 +1,75 @@
+{"question_id": "gpt4_fe651585_abs", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 21/49 docs unfinished, no progress for 1200s", "ts": 1798484689.5384629}
+{"question_id": "gpt4_194be4b3", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 24/44 docs unfinished, no progress for 1200s", "ts": 1798484691.486861}
+{"question_id": "gpt4_ab202e7f", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 25/46 docs unfinished, no progress for 1200s", "ts": 1798484691.7800992}
+{"question_id": "9aaed6a3", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 51/51 docs unfinished, no progress for 1200s", "ts": 1798486430.270535}
+{"question_id": "726462e0", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798487420.224085}
+{"question_id": "e982271f", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 26/54 docs unfinished, no progress for 1200s", "ts": 1798552226.064825}
+{"question_id": "3a704032", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 30/48 docs unfinished, no progress for 1200s", "ts": 1798552230.2393842}
+{"question_id": "38146c39", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 38/46 docs unfinished, no progress for 1200s", "ts": 1798552240.479311}
+{"question_id": "51b23612", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798553512.74669}
+{"question_id": "6b168ec8", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 50/50 docs unfinished, no progress for 1200s", "ts": 1798553521.170049}
+{"question_id": "8ebdbe50", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798553522.649904}
+{"question_id": "3e321797", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 12/50 docs unfinished, no progress for 1200s", "ts": 1798559373.604309}
+{"question_id": "a9f6b44c", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 14/45 docs unfinished, no progress for 1200s", "ts": 1798559475.319683}
+{"question_id": "c8c3f81d", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 24/52 docs unfinished, no progress for 1200s", "ts": 1798559641.433248}
+{"question_id": "720133ac", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 39/47 docs unfinished, no progress for 1200s", "ts": 1798568841.251787}
+{"question_id": "8077ef71", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798568843.133659}
+{"question_id": "07741c45", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 47/49 docs unfinished, no progress for 1200s", "ts": 1798568843.2299762}
+{"question_id": "75f70248", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 42/42 docs unfinished, no progress for 1200s", "ts": 1798570315.513526}
+{"question_id": "65240037", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 51/51 docs unfinished, no progress for 1200s", "ts": 1798570331.552938}
+{"question_id": "1da05512", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798570332.8644469}
+{"question_id": "618f13b2", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 49/49 docs unfinished, no progress for 1200s", "ts": 1798572341.948603}
+{"question_id": "ed4ddc30", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798573059.0721421}
+{"question_id": "8c18457d", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 41/41 docs unfinished, no progress for 1200s", "ts": 1798573059.949874}
+{"question_id": "195a1a1b", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798573555.560849}
+{"question_id": "ccb36322", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 21/46 docs unfinished, no progress for 1200s", "ts": 1798578058.0586472}
+{"question_id": "gpt4_70e84552_abs", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 26/50 docs unfinished, no progress for 1200s", "ts": 1798578144.924931}
+{"question_id": "gpt4_731e37d7", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 25/48 docs unfinished, no progress for 1200s", "ts": 1798578153.533878}
+{"question_id": "gpt4_2f56ae70", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 45/45 docs unfinished, no progress for 1200s", "ts": 1798631323.147715}
+{"question_id": "cc5ded98", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 53/53 docs unfinished, no progress for 1200s", "ts": 1798631323.317738}
+{"question_id": "2698e78f_abs", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798631324.1934872}
+{"question_id": "38146c39", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 3/46 docs unfinished, no progress for 1200s", "ts": 1798647342.26262}
+{"question_id": "3a704032", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 6/48 docs unfinished, no progress for 1200s", "ts": 1798647346.22703}
+{"question_id": "e982271f", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 11/54 docs unfinished, no progress for 1200s", "ts": 1798647454.1509602}
+{"question_id": "bb7c3b45", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 7/47 docs unfinished, no progress for 1200s", "ts": 1798659563.090474}
+{"question_id": "gpt4_6ed717ea", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 21/46 docs unfinished, no progress for 1200s", "ts": 1798659570.665416}
+{"question_id": "38146c39", "attempt": 2, "slot": 0, "error": "RuntimeError: ingest stalled: 43/46 docs unfinished, no progress for 1200s", "ts": 1798659576.9520488}
+{"question_id": "e982271f", "attempt": 2, "slot": 1, "error": "RuntimeError: ingest stalled: 54/54 docs unfinished, no progress for 1200s", "ts": 1798660889.661953}
+{"question_id": "bb7c3b45", "attempt": 2, "slot": 0, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798660895.521589}
+{"question_id": "3a704032", "attempt": 2, "slot": 2, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798660899.540707}
+{"question_id": "38146c39", "attempt": 3, "slot": 0, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798663482.139549}
+{"question_id": "e982271f", "attempt": 3, "slot": 2, "error": "RuntimeError: ingest stalled: 54/54 docs unfinished, no progress for 1200s", "ts": 1798663482.858469}
+{"question_id": "gpt4_6ed717ea", "attempt": 2, "slot": 1, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798663493.2906299}
+{"question_id": "bb7c3b45", "attempt": 3, "slot": 0, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798665053.6421142}
+{"question_id": "3a704032", "attempt": 3, "slot": 2, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798665057.661681}
+{"question_id": "gpt4_6ed717ea", "attempt": 3, "slot": 1, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798665066.630941}
+{"question_id": "e982271f", "attempt": 1, "slot": 1, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709169.0837429}
+{"question_id": "38146c39", "attempt": 1, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709169.0852249}
+{"question_id": "3a704032", "attempt": 1, "slot": 0, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709169.086407}
+{"question_id": "gpt4_6ed717ea", "attempt": 1, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709169.087856}
+{"question_id": "bb7c3b45", "attempt": 1, "slot": 1, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709169.0894961}
+{"question_id": "38146c39", "attempt": 2, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709171.220939}
+{"question_id": "e982271f", "attempt": 2, "slot": 0, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709171.2219882}
+{"question_id": "gpt4_6ed717ea", "attempt": 2, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709171.2227159}
+{"question_id": "bb7c3b45", "attempt": 2, "slot": 0, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709171.223978}
+{"question_id": "38146c39", "attempt": 3, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709171.224556}
+{"question_id": "e982271f", "attempt": 3, "slot": 0, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709172.377483}
+{"question_id": "3a704032", "attempt": 2, "slot": 1, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709172.378986}
+{"question_id": "gpt4_6ed717ea", "attempt": 3, "slot": 2, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709172.379522}
+{"question_id": "bb7c3b45", "attempt": 3, "slot": 0, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709172.3807292}
+{"question_id": "3a704032", "attempt": 3, "slot": 1, "error": "URLError: <urlopen error [Errno 61] Connection refused>", "ts": 1798709172.381046}
+{"question_id": "38146c39", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798710920.494796}
+{"question_id": "3a704032", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798710920.497389}
+{"question_id": "e982271f", "attempt": 1, "slot": 1, "error": "RuntimeError: ingest stalled: 54/54 docs unfinished, no progress for 1200s", "ts": 1798710921.626647}
+{"question_id": "38146c39", "attempt": 2, "slot": 1, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798712263.9864378}
+{"question_id": "gpt4_6ed717ea", "attempt": 1, "slot": 0, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798712264.052962}
+{"question_id": "bb7c3b45", "attempt": 1, "slot": 2, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798712264.8291671}
+{"question_id": "3a704032", "attempt": 2, "slot": 1, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798713982.6829739}
+{"question_id": "38146c39", "attempt": 3, "slot": 2, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798713984.553879}
+{"question_id": "e982271f", "attempt": 2, "slot": 0, "error": "RuntimeError: ingest stalled: 54/54 docs unfinished, no progress for 1200s", "ts": 1798713985.96898}
+{"question_id": "gpt4_6ed717ea", "attempt": 2, "slot": 1, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798715598.07057}
+{"question_id": "bb7c3b45", "attempt": 2, "slot": 2, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798715617.71253}
+{"question_id": "3a704032", "attempt": 3, "slot": 0, "error": "RuntimeError: ingest stalled: 48/48 docs unfinished, no progress for 1200s", "ts": 1798715620.444135}
+{"question_id": "e982271f", "attempt": 3, "slot": 1, "error": "RuntimeError: ingest stalled: 54/54 docs unfinished, no progress for 1200s", "ts": 1798716892.106271}
+{"question_id": "gpt4_6ed717ea", "attempt": 3, "slot": 2, "error": "RuntimeError: ingest stalled: 46/46 docs unfinished, no progress for 1200s", "ts": 1798716894.728286}
+{"question_id": "bb7c3b45", "attempt": 3, "slot": 0, "error": "RuntimeError: ingest stalled: 47/47 docs unfinished, no progress for 1200s", "ts": 1798716897.770249}

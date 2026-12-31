@@ -1,0 +1,6 @@
+__pycache__/
+data_untrusted/
+LongMemEval-src/
+venv-lme/
+logs/
+run/
