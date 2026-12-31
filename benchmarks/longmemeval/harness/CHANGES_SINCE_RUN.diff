@@ -1,0 +1,37 @@
+--- a/run_lme.py	2026-12-31 07:56:12
++++ b/run_lme.py	2026-12-31 07:52:39
+@@ -18,6 +18,7 @@
+ W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ sys.path.insert(0, os.path.join(W, "harness"))
+ sys.path.insert(0, os.path.join(W, "LongMemEval-src"))
++sys.path.insert(0, os.path.join(W, "LongMemEval-src", "src", "evaluation"))  # layout of the official repo
+ from or_balance import balance  # noqa: E402
+ 
+ MIND_BASE = int(os.environ.get("LME_MIND_PORT", "8790"))  # instance i = port 8790+i
+@@ -150,6 +151,12 @@
+         elif time.time() - last_progress > STALL_SEC:
+             # e.g. the Mac slept mid-ingest: open upstream calls die and the engine can wedge.
+             # Never score a half-built store: abandon this attempt; the question is retried in a fresh workspace.
++            # Delete this attempt's docs so the instance does not keep ingesting them and starve the retry.
++            for i in ids:
++                try:
++                    http("DELETE", f"{MIND}/developer/v1/documents/{i}", headers={"X-API-Key": key}, timeout=30)
++                except Exception:
++                    pass
+             raise RuntimeError(f"ingest stalled: {len(pending)}/{len(ids)} docs unfinished, no progress for {STALL_SEC}s")
+     if pending:
+         raise RuntimeError(f"ingest timeout: {len(pending)} docs unfinished")
+--- a/or_proxy.py	2026-12-31 07:56:12
++++ b/or_proxy.py	2026-12-31 07:36:29
+@@ -43,7 +43,10 @@
+         STATE["inflight"] += 1
+         t0 = time.time()
+         try:
+-            async with ClientSession(timeout=ClientTimeout(total=600)) as s:
++            # A dead upstream socket (Mac slept, network blip) must not hold a slot for 10 min:
++            # bound connect and the gap between reads (healthy p99.9: chat 49 s, embeddings 17 s).
++            rd = 60 if path.endswith("embeddings") else 180
++            async with ClientSession(timeout=ClientTimeout(total=600, connect=20, sock_connect=20, sock_read=rd)) as s:
+                 async with s.request(request.method, f"{UP}/{path}", data=body, headers=hdrs) as r:
+                     data = await r.read()
+                     status = r.status
